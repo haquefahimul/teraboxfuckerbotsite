@@ -18,7 +18,7 @@ BOT_TOKEN = "8624008885:AAEbINEfz-GdOtAlubz6GAZtPWnT09QJ2FY"
 # Base URL of your FastAPI server (e.g. "https://your-app.onrender.com")
 # Used by the bot to generate /stream download links that work without client cookies.
 # Leave empty if you only use the bot without the API server.
-API_BASE_URL = ""
+API_BASE_URL = "https://teraboxfuckerbotsite.onrender.com"
 
 # Comma-separated Telegram user IDs allowed to use the bot.
 # Leave empty ("") to allow everyone.
