@@ -1,0 +1,31 @@
+services:
+  # FastAPI server - always running
+  - type: web
+    name: terabox-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.0"
+      - key: RUN_API
+        value: "true"
+
+  # Telegram bot - separate background worker
+  - type: worker
+    name: terabox-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.0"
+      - key: BOT_TOKEN
+        sync: false  # Set this in Render dashboard
+      - key: API_BASE_URL
+        fromService:
+          name: terabox-api
+          type: web
+          property: hosturl
+      - key: SECRET_COMMAND
+        value: "11223344"

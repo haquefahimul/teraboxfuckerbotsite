@@ -1,0 +1,15 @@
+# Netscape HTTP Cookie File
+# http://curl.haxx.se/rfc/cookie_spec.html
+# Paste your Terabox cookies here in Netscape format.
+# Use browser extension "Cookie-Editor" to export.
+# The /11223344 bot command also updates this file automatically.
+
+.dm.terabox.com	TRUE	/	TRUE	1777586265	__stripe_sid	99b07a8d-81b6-4a92-ba78-b86d49731b02708338
+#HttpOnly_.terabox.com	TRUE	/	TRUE	1785274051	ndus	YVoWvgEteHui2FUKDcy8IKJWmM8dPwCMM4g4cdgz
+dm.terabox.com	FALSE	/	FALSE	1780176462	ndut_fmt	9E7965F337EEECF77E42858EB84C48100B4BAFEF99E9EC79304B22A6D8F4BF1B
+dm.terabox.com	FALSE	/	FALSE	1793136463	g_state	{"i_l":0,"i_ll":1777584463063,"i_b":"BX3sbFaZHo6Xp1zBqYXjANGEAyhyPV4gYfSNjmgvL5M","i_e":{"enable_itp_optimization":0},"i_et":1777583027924}
+.terabox.com	TRUE	/	FALSE	1782767019	browserid	F1XJGKPVgJmPbaVyVV46y3lWexfO5hHcuT6q5lgWKevjDx29t72ltY37o_w=
+.dm.terabox.com	TRUE	/	TRUE	1793136465	__stripe_mid	cb16dbcd-05c1-47a2-99f1-763aa0be3a3b47b9d3
+dm.terabox.com	FALSE	/	FALSE	1777670884	csrfToken	GtWrO_gggORkAhbqphQ3HwUe
+.terabox.com	TRUE	/	FALSE	1780176464	lang	en
+dm.terabox.com	FALSE	/	FALSE	1780176463	ndut_fmv	96e634972de9c301f3b37f7b3c7e2911d6225cb5b752d207532db634207064c4f408b7b127f26ad50d3547c4523f1c3533308c0c582f5ef8d462355f5705d3dea82bed3b04fb7b1be80a6576fd40642ae4353806966ff48782f8a9bf2d2fc86c053d1fa1845f31289c36eee5f54792f2
